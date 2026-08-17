@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: textInformation 1.5\n"
 "Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
-"POT-Creation-Date: 2026-07-12 10:37-0700\n"
+"POT-Creation-Date: 2026-08-18 03:22+0500\n"
 "PO-Revision-Date: 2026-07-12 17:39+0000\n"
 "Last-Translator: Carter Temm <cartertemm@gmail.com>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -20,256 +20,284 @@ msgstr ""
 "Generated-By: Babel 2.18.0\n"
 
 #. translators: error
-#: addon/globalPlugins/text_information/__init__.py:122
-#: addon/globalPlugins/text_information/__init__.py:286
-#: addon/globalPlugins/text_information/definitions.py:35
+#: addon/globalPlugins/text_information/__init__.py:140
+#: addon/globalPlugins/text_information/__init__.py:331
+#: addon/globalPlugins/text_information/definitions.py:140
+#: addon/globalPlugins/text_information/providers.py:150
+#: addon/globalPlugins/text_information/providers.py:155
+#: addon/globalPlugins/text_information/providers.py:162
 msgid "error"
 msgstr "error"
 
 #. translators: message spoken when we can't connect (error with connection)
-#: addon/globalPlugins/text_information/__init__.py:128
-#: addon/globalPlugins/text_information/__init__.py:304
-#: addon/globalPlugins/text_information/definitions.py:57
+#: addon/globalPlugins/text_information/__init__.py:146
+#: addon/globalPlugins/text_information/__init__.py:349
+#: addon/globalPlugins/text_information/definitions.py:173
 msgid "error making connection"
 msgstr "error de conexión"
 
 #. translators: message spoken when the connection is refused by our target
-#: addon/globalPlugins/text_information/__init__.py:140
-#: addon/globalPlugins/text_information/__init__.py:306
-#: addon/globalPlugins/text_information/definitions.py:62
+#: addon/globalPlugins/text_information/__init__.py:158
+#: addon/globalPlugins/text_information/__init__.py:351
+#: addon/globalPlugins/text_information/definitions.py:178
 msgid "error, connection refused by target"
 msgstr "error, conexión rechazada por el destino"
 
-#. translators: message, followed by the error, spoken when the response
-#. returned contains an error
-#: addon/globalPlugins/text_information/__init__.py:172
+#. translators: message, followed by the error, spoken when the response returned contains an error
+#: addon/globalPlugins/text_information/__init__.py:190
 msgid "error obtaining IP info "
 msgstr "error al obtener información de IP "
 
-#: addon/globalPlugins/text_information/__init__.py:177
+#: addon/globalPlugins/text_information/__init__.py:196
 msgid "country"
 msgstr "país"
 
-#: addon/globalPlugins/text_information/__init__.py:181
+#: addon/globalPlugins/text_information/__init__.py:200
 msgid "region"
 msgstr "región"
 
-#: addon/globalPlugins/text_information/__init__.py:185
+#: addon/globalPlugins/text_information/__init__.py:204
 msgid "city"
 msgstr "ciudad"
 
-#: addon/globalPlugins/text_information/__init__.py:189
+#: addon/globalPlugins/text_information/__init__.py:208
 msgid "zipcode"
 msgstr "código postal"
 
-#: addon/globalPlugins/text_information/__init__.py:193
+#: addon/globalPlugins/text_information/__init__.py:212
 msgid "longitude"
 msgstr "longitud"
 
-#: addon/globalPlugins/text_information/__init__.py:197
+#: addon/globalPlugins/text_information/__init__.py:216
 msgid "latitude"
 msgstr "latitud"
 
-#: addon/globalPlugins/text_information/__init__.py:201
+#: addon/globalPlugins/text_information/__init__.py:220
 msgid "timezone"
 msgstr "zona horaria"
 
-#: addon/globalPlugins/text_information/__init__.py:205
+#: addon/globalPlugins/text_information/__init__.py:224
 msgid "ISP"
 msgstr "ISP"
 
-#: addon/globalPlugins/text_information/__init__.py:210
+#: addon/globalPlugins/text_information/__init__.py:229
 msgid "mobile connection"
 msgstr "conexión móvil"
 
-#: addon/globalPlugins/text_information/__init__.py:212
+#: addon/globalPlugins/text_information/__init__.py:231
 msgid "Proxy, VPN or Tor exit address"
 msgstr "dirección de salida de Proxy, VPN o Tor"
 
-#. translators: message spoken when we're unable to find a book with the given
-#. ISBN
-#: addon/globalPlugins/text_information/__init__.py:227
+#. translators: message spoken when we're unable to find a book with the given ISBN
+#: addon/globalPlugins/text_information/__init__.py:246
 msgid "no book with that ISBN found"
 msgstr "no se encontró ningún libro con ese ISBN"
 
-#: addon/globalPlugins/text_information/__init__.py:233
-#: addon/globalPlugins/text_information/__init__.py:323
+#: addon/globalPlugins/text_information/__init__.py:253
+#: addon/globalPlugins/text_information/__init__.py:368
 msgid "title"
 msgstr "título"
 
-#: addon/globalPlugins/text_information/__init__.py:237
+#: addon/globalPlugins/text_information/__init__.py:257
 msgid "author (s)"
 msgstr "autor(es)"
 
-#: addon/globalPlugins/text_information/__init__.py:241
+#: addon/globalPlugins/text_information/__init__.py:261
 msgid "language"
 msgstr "idioma"
 
 #. translators: label for the page description field in URL output
-#: addon/globalPlugins/text_information/__init__.py:245
-#: addon/globalPlugins/text_information/__init__.py:329
+#: addon/globalPlugins/text_information/__init__.py:265
+#: addon/globalPlugins/text_information/__init__.py:374
 msgid "description"
 msgstr "descripción"
 
-#: addon/globalPlugins/text_information/__init__.py:249
+#: addon/globalPlugins/text_information/__init__.py:269
 msgid "maturity rating"
 msgstr "clasificación por edad"
 
-#: addon/globalPlugins/text_information/__init__.py:253
+#: addon/globalPlugins/text_information/__init__.py:273
 msgid "published date"
 msgstr "fecha de publicación"
 
 #. translators: label for the phonetic pronunciation of a word
 #. translators: fallback label for a pronunciation audio button when no locale
 #. or phonetic transcription could be determined for it
-#: addon/globalPlugins/text_information/__init__.py:269
-#: addon/globalPlugins/text_information/definitions.py:98
+#. Contributor names are wiki usernames, so they arrive with underscores for spaces
+#. and often a parenthesised account name that adds nothing when spoken
+#. translators: fallback label for a pronunciation audio button when neither an accent
+#. nor a contributor could be determined for the recording
+#: addon/globalPlugins/text_information/__init__.py:308
+#: addon/globalPlugins/text_information/definitions.py:213
+#: addon/globalPlugins/text_information/providers.py:308
 msgid "pronunciation"
 msgstr "pronunciación"
 
 #. translators: The message spoken when a word was not found.
-#: addon/globalPlugins/text_information/__init__.py:273
-#: addon/globalPlugins/text_information/definitions.py:47
+#: addon/globalPlugins/text_information/__init__.py:312
+#: addon/globalPlugins/text_information/definitions.py:161
+#: addon/globalPlugins/text_information/providers.py:142
+#: addon/globalPlugins/text_information/providers.py:171
 msgid "unable to find definition for word"
 msgstr "no se pudo encontrar la definición de la palabra"
 
 #. translators: message spoken when the page title cannot be retrieved
-#: addon/globalPlugins/text_information/__init__.py:320
+#: addon/globalPlugins/text_information/__init__.py:365
 msgid "unable to retrieve page title"
 msgstr "no se pudo obtener el título de la página"
 
 #. translators: label for the content length field in URL output
-#: addon/globalPlugins/text_information/__init__.py:334
+#: addon/globalPlugins/text_information/__init__.py:379
 msgid "content length"
 msgstr "longitud del contenido"
 
 #. translators: label spoken when a URL redirects to a different domain
-#: addon/globalPlugins/text_information/__init__.py:340
+#: addon/globalPlugins/text_information/__init__.py:385
 msgid "redirects to"
 msgstr "redirige a"
 
-#: addon/globalPlugins/text_information/__init__.py:355
+#. translators: title of the add-on's settings category in NVDA's settings dialog
+#: addon/globalPlugins/text_information/__init__.py:427
+#: addon/globalPlugins/text_information/settings.py:37
 msgid "Text Information"
 msgstr "Información de texto"
 
 #. translators: message spoken when the clipboard is empty
-#: addon/globalPlugins/text_information/__init__.py:372
+#: addon/globalPlugins/text_information/__init__.py:453
 msgid "There is no text on the clipboard"
 msgstr "No hay texto en el portapapeles"
 
-#: addon/globalPlugins/text_information/__init__.py:377
+#: addon/globalPlugins/text_information/__init__.py:458
 msgid "speaks information of text on the clipboard"
 msgstr "dice la información del texto en el portapapeles"
 
 #. translators: message spoken when no text is selected or focused
-#: addon/globalPlugins/text_information/__init__.py:397
+#: addon/globalPlugins/text_information/__init__.py:478
 msgid "select or focus something first"
 msgstr "selecciona o enfoca algo primero"
 
-#: addon/globalPlugins/text_information/__init__.py:401
+#: addon/globalPlugins/text_information/__init__.py:482
 msgid "speaks information for currently selected text"
 msgstr "dice la información del texto actualmente seleccionado"
 
-#. translators: title of the dialog showing a word's definition and
-#. pronunciation audio buttons
-#: addon/globalPlugins/text_information/__init__.py:412
-#, python-brace-format, fuzzy
+#. translators: title of the dialog showing a word's definition and pronunciation audio buttons
+#: addon/globalPlugins/text_information/__init__.py:493
+#, fuzzy, python-brace-format
 msgid "Definition for {0}"
 msgstr "Definición de {0}"
 
-#. translators: message spoken when the user tries getting previous
-#. information
-#. but there is none
-#: addon/globalPlugins/text_information/__init__.py:418
+#. translators: message spoken when the user tries getting previous information but there is none
+#: addon/globalPlugins/text_information/__init__.py:501
 msgid "you haven't yet gotten info"
 msgstr "aún no has obtenido información"
 
-#: addon/globalPlugins/text_information/__init__.py:421
+#: addon/globalPlugins/text_information/__init__.py:504
 msgid "reports the last retrieved information in a browseable dialog"
 msgstr "informa la última información obtenida en un diálogo navegable"
 
 #. translators: credit card
-#: addon/globalPlugins/text_information/__init__.py:430
+#: addon/globalPlugins/text_information/__init__.py:513
 msgid "credit card"
 msgstr "tarjeta de crédito"
 
-#. translators: message spoken after selecting text that contains an IP v4
-#. address
-#: addon/globalPlugins/text_information/__init__.py:434
+#. translators: message spoken after selecting text that contains an IP v4 address
+#: addon/globalPlugins/text_information/__init__.py:517
 msgid " IPv4 address, retrieving information..."
 msgstr " dirección IPv4, obteniendo información..."
 
-#. translators: message spoken after selecting text that contains an IP v6
-#. address
-#: addon/globalPlugins/text_information/__init__.py:438
+#. translators: message spoken after selecting text that contains an IP v6 address
+#: addon/globalPlugins/text_information/__init__.py:521
 msgid "IPv6 address, retrieving information..."
 msgstr "dirección IPv6, obteniendo información..."
 
 #. translators: phone number
-#: addon/globalPlugins/text_information/__init__.py:443
+#: addon/globalPlugins/text_information/__init__.py:526
 msgid "phone number"
 msgstr "número de teléfono"
 
 #. translators: email
-#: addon/globalPlugins/text_information/__init__.py:446
+#: addon/globalPlugins/text_information/__init__.py:529
 msgid "email"
 msgstr "correo electrónico"
 
 #. translators: message spoken after text is selected that contains an ISBN
-#: addon/globalPlugins/text_information/__init__.py:449
+#: addon/globalPlugins/text_information/__init__.py:532
 msgid "isbn: retrieving information..."
 msgstr "isbn: obteniendo información..."
 
 #. translators: message spoken after selecting text that contains a URL
-#: addon/globalPlugins/text_information/__init__.py:454
+#: addon/globalPlugins/text_information/__init__.py:537
 msgid "URL, retrieving page information..."
 msgstr "URL, obteniendo información de la página..."
 
-#. translators: message spoken after selecting text that contains a word (will
-#. be defined)
-#: addon/globalPlugins/text_information/__init__.py:458
+#. translators: message spoken after selecting text that contains a word (will be defined)
+#: addon/globalPlugins/text_information/__init__.py:541
 msgid "retrieving word information..."
 msgstr "obteniendo información de la palabra..."
 
+#. translators: message spoken when the word exists but the dictionary has no definition for it
+#: addon/globalPlugins/text_information/definitions.py:158
+msgid "definition unavailable"
+msgstr "definición no disponible"
+
+#. translators: message spoken when the dictionary service is temporarily unreachable
+#: addon/globalPlugins/text_information/definitions.py:165
+#: addon/globalPlugins/text_information/providers.py:146
+msgid "dictionary service unavailable, please try again"
+msgstr "servicio de diccionario no disponible, inténtelo de nuevo"
+
 #. translators: label for an example sentence using a word
-#: addon/globalPlugins/text_information/definitions.py:126
+#: addon/globalPlugins/text_information/definitions.py:254
 msgid "example"
 msgstr "ejemplo"
 
 #. translators: label for a list of synonyms
-#: addon/globalPlugins/text_information/definitions.py:129
-#: addon/globalPlugins/text_information/definitions.py:142
+#: addon/globalPlugins/text_information/definitions.py:257
+#: addon/globalPlugins/text_information/definitions.py:270
 msgid "synonyms"
 msgstr "sinónimos"
 
 #. translators: label for a list of antonyms
-#: addon/globalPlugins/text_information/definitions.py:132
-#: addon/globalPlugins/text_information/definitions.py:144
+#: addon/globalPlugins/text_information/definitions.py:260
+#: addon/globalPlugins/text_information/definitions.py:272
 msgid "antonyms"
 msgstr "antónimos"
 
-#. translators: label for a button that plays a pronunciation audio clip, {0}
-#. is the locale/variant
-#: addon/globalPlugins/text_information/definitions.py:229
-#, python-brace-format, fuzzy
+#. translators: message spoken when a word's pronunciation cannot be played
+#: addon/globalPlugins/text_information/definitions.py:347
+msgid "pronunciation unavailable"
+msgstr "pronunciación no disponible"
+
+#. translators: label for a button that plays a pronunciation audio clip, {0} is the locale/variant
+#: addon/globalPlugins/text_information/definitions.py:396
+#, fuzzy, python-brace-format
 msgid "Play {0}"
 msgstr "Reproducir {0}"
 
+#. translators: label for the dictionary used to look up word definitions
+#: addon/globalPlugins/text_information/settings.py:44
+msgid "Dictionary for word &definitions:"
+msgstr "Diccionario para las &definiciones de palabras:"
+
+#: addon/globalPlugins/text_information/settings.py:56
+msgid ""
+"If the selected dictionary lacks a definition or &pronunciation, try another "
+"source"
+msgstr "Si el diccionario seleccionado carece de definición o &pronunciación, probar otra fuente"
+
 #. Add-on summary, usually the user visible name of the addon.
-#. Translators: Summary for this add-on to be shown on installation and add-on
-#. information.
+#. Translators: Summary for this add-on to be shown on installation and add-on information.
 #: buildVars.py:17
 msgid "text information"
 msgstr "información de texto"
 
 #. Add-on description
-#. Translators: Long description to be shown for this add-on on add-on
-#. information from add-ons manager
+#. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 #: buildVars.py:20
 msgid ""
 "Provides information like dictionary definitions for selected text. Press "
-"NVDA+; (semicolon) to activate, NVDA + shift + ; to get information from the"
-" clipboard, and NVDA + control + ; to speak the last retrieved information. "
+"NVDA+; (semicolon) to activate, NVDA + shift + ; to get information from the "
+"clipboard, and NVDA + control + ; to speak the last retrieved information. "
 "You can press this twice quickly to have it displayed in a browseable "
 "dialog. Note: for non-english keyboard layouts these gestures might need to "
 "be redefined in the input gestures dialog."

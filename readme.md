@@ -8,7 +8,7 @@ With a single keypress, it can give you the meaning of a word, geolocate an IP a
 Currently, the following features are supported:
 
 * IP address information. Includes geolocation, ISP, VPN/tor exit node and cellular network identification.
-* english dictionary definitions, part of speech, example sentences, synonyms, antonyms, etc. Courtesy of the [Free Dictionary API](https://dictionaryapi.dev/). When you bring up a word definition in a browsable dialog, buttons are included to hear its pronunciation, when audio is available
+* english dictionary definitions, part of speech, example sentences, synonyms, antonyms, etc. Definitions come from either the [Free Dictionary API](https://dictionaryapi.dev/) or [Wiktionary](https://en.wiktionary.org/), whichever you select in the settings. When you bring up a word definition in a browsable dialog, buttons are included to hear its pronunciation, when audio is available
 * ISBN lookups via the google books API
 * URL information. Fetches the page title, meta description, content length, and final domain (if the URL redirects to a different one) before you visit a site.
 * credit card type verification (Mastercard, Visa, Discover, Amex, etc)
@@ -16,6 +16,17 @@ Currently, the following features are supported:
 The add-on implements support for identifying phone numbers and email addresses as well, though no actual information is obtained. This is apt to change as soon as I can find something to do with them, and a straightforward API that meets our specifications.
 
 Note: Regular expressions are used under the hood to verify data. This means that email addresses and card numbers will never leave your machine.
+
+## Settings
+
+Options live under NVDA menu -> Preferences -> Settings -> Text Information.
+
+* Dictionary for word definitions. Choose between the Free Dictionary API and Wiktionary. The Free Dictionary API is the default. Its entries are more concise and it supplies pronunciation audio, but it is less reliable and lacks entries for some very common words. Wiktionary is more dependable and covers far more, at the cost of longer, more technical definitions and no pronunciation audio of its own.
+* If the selected dictionary lacks a definition or pronunciation, try another source. Off by default. When enabled, a word the selected dictionary cannot define is looked up in the other one, and a pronunciation it cannot supply is looked for among [Wikimedia Commons](https://commons.wikimedia.org/) recordings.
+
+Words are looked up without any punctuation surrounding them, so selecting a word at the end of a sentence or inside quotes or brackets works as expected. Punctuation inside a word is kept, leaving things like let's and so-so intact.
+
+If the selected dictionary reports that a word does not exist, the add-on confirms this against Wiktionary before telling you so. A word that does exist but has no entry available is reported as "definition unavailable" instead, so a real word is never reported as not being a word.
 
 ## Keystrokes
 
