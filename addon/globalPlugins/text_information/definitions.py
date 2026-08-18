@@ -148,6 +148,9 @@ def fetch_word_entry(word, reportErrors=True):
 			headers={"User-Agent": CHROME_UA},
 		)
 		response = urlopen_with_retry(req, timeout=10).read()
+		# Parsed inside the try, because a request can succeed and still carry a body we
+		# cannot use. The API has been seen returning an empty 200 while it is unwell.
+		return json.loads(response)[0]
 	except HTTPError as h:
 		if h.code == 404:
 			log.debug(f"No dictionary entry for word: {word}")
@@ -179,11 +182,15 @@ def fetch_word_entry(word, reportErrors=True):
 		else:
 			report(error + ": " + str(u))
 		return None
+	except (ValueError, IndexError) as e:
+		log.error(f"Unusable response body for {word!r}: {e}")
+		# translators: message spoken when the word exists but the dictionary has no definition for it
+		report(_("definition unavailable"))
+		return None
 	except Exception as e:
 		log.error(f"Unexpected error fetching definition for {word!r}: {e}", exc_info=True)
 		report(error + ": " + str(e))
 		return None
-	return json.loads(response)[0]
 
 
 def get_entry_phonetic(entry):

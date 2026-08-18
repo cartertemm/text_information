@@ -312,16 +312,17 @@ def get_word_info(text):
 		ui.message(_("unable to find definition for word"))
 		return
 	tones.beep(300, 200)
-	audio = entry.get("audio", [])
-	# The chosen dictionary may not carry pronunciation audio at all, in which case looking
-	# elsewhere for it is part of what the fallback option asks for
-	if not audio and settings.should_use_fallback():
-		audio = providers.get_commons_audio(word)
-	lastAudio = audio
+	lastAudio = entry.get("audio", [])
 	lastWord = word
 	lastIsWordDefinition = True
 	last = ". ".join(fields)
 	ui.message(last)
+	# The chosen dictionary may not carry pronunciation audio at all, in which case looking
+	# elsewhere for it is part of what the fallback option asks for. That is a request, so it
+	# happens once the definition has been spoken rather than delaying it. The dialog that
+	# uses the audio needs a second keypress, which takes longer than the lookup does.
+	if not lastAudio and settings.should_use_fallback():
+		lastAudio = providers.get_commons_audio(word)
 
 
 def get_url_info(addr, timeout=10):
