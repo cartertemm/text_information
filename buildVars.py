@@ -42,6 +42,8 @@ import os.path
 pythonSources = [
 	os.path.join("addon", "globalPlugins", "text_information", "__init__.py"),
 	os.path.join("addon", "globalPlugins", "text_information", "definitions.py"),
+	os.path.join("addon", "globalPlugins", "text_information", "providers.py"),
+	os.path.join("addon", "globalPlugins", "text_information", "settings.py"),
 ]
 
 # Files that contain strings for translation. Usually your python sources
